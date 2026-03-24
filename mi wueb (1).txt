@@ -1,0 +1,108 @@
+<gana dinero>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La mejor manera de ganar dinero en internet</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+text-align: center;
+    }
+
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    .container {
+      width: 90%;max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bienvenido a mi página web</h1>
+    <p>Una página sencilla hecha con HTML y CSS</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Sobre mí</a>
+    <a href="#">Servicios</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Inicio</h2>
+      <p>Con esta forma miles estan ganando dinero mientras tu estas en tu casa te gustaria saber como se hace? Tranquilo ya estoy yo aqui</p>
+    </div>
+
+    <div class="card">
+      <h2>Sobre mí</h2>
+      <p>Yo era igual que tu hasta que me dejeron la forma mas facil de hacer dinero sin mover un solo dedo</p>
+    </div>
+
+    <div class="card">
+      <h2>Servicios</h2>
+      <p>Conoces la reventa de productos? Es la mejor manera de hacer dinero facil y rapido, la reventa es comprar productos baratos y revenderlos mucho más caros y así tener alto beneficio.
+   Aqui puedes comprar estos productos tan baratos "beacons.ai/proveedorespremium" el mejor provedor respecto a productos luego vendelos por wallapop,ebay... .</p>
+    </div>
+
+    <div class="card">
+      <h2>Contacto</h2>
+      <p>Email: nloilonadi@gmail.com</p>
+   
+
+  <footer>
+    <p>© 2026 Mi Página Web</p>
+  </footer>
+
+</body>
+</html>
